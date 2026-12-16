@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/imagen"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scaleType="fitCenter"
+        android:contentDescription="Foto seleccionada" />
+
+    <TextView
+        android:id="@+id/info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Elige una foto"
+        android:paddingTop="8dp" />
+
+    <Button
+        android:id="@+id/btnElegir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Elegir foto" />
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchGris"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Escala de grises" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Brillo" />
+
+    <SeekBar
+        android:id="@+id/seekBrillo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="200"
+        android:progress="100" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contraste" />
+
+    <SeekBar
+        android:id="@+id/seekContraste"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="200"
+        android:progress="100" />
+
+    <Button
+        android:id="@+id/btnRotar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rotar 90°" />
+</LinearLayout>
