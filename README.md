@@ -76,9 +76,9 @@ Carpeta: `P4_Camara`
 - Grabar, parar y escuchar
 - Cronómetro y medidor de nivel
 
-![EJ4 grabadora](UD3_Trabajo/P4_Camara/captura_app.png)
+![EJ4 grabadora](./P4_Camara/notasave_P4.png)
 
-![EJ4 Device Explorer](UD3_Trabajo/P4_Camara/captura_device_explorer.png)
+![EJ4 Device Explorer](./P4_Camara/explorador_P4.png)
 
 **Explicación**
 - El permiso `RECORD_AUDIO` se pide al pulsar Grabar. Si lo había negado antes, la app explica para qué sirve. Si lo niega, no se cierra.
