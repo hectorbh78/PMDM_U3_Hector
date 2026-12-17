@@ -18,7 +18,7 @@ Carpeta: `P1_Sonidos`
 - Música en bucle y barra de volumen
 - Velocidad, silencio y `onStart()` / `onStop()`
 
-![EJ1 botonera](UD3_Trabajo/P1_Sonidos/captura_app.png)
+![EJ1 botonera](./P1_Sonidos/captura_p1.png)
 
 **Explicación**
 - `SoundPool` reproduce sonidos cortos y deja que suenen varios a la vez.
