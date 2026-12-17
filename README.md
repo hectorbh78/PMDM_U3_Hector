@@ -55,9 +55,9 @@ Carpeta: `P3_Video`
 - Lista de vídeos y estado en pantalla
 - Subtítulos, Reintentar y posición al girar
 
-![EJ3 vídeo](UD3_Trabajo/P3_Video/captura_app.png)
+![EJ3 vídeo](./P3_Video/subtitulos_P3.png)
 
-![EJ3 Logcat](UD3_Trabajo/P3_Video/captura_logcat.png)
+![EJ3 Logcat](./P3_Video/logcat_P3.png)
 
 **Explicación**
 - El vídeo lo reproduce `ExoPlayer` y se ve en un `PlayerView`.

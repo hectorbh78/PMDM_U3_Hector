@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00.000 --> 00:02.000
+Hola, este es mi reproductor de vídeo
+
+00:02.000 --> 00:04.000
+Los subtítulos están en formato VTT
+
+00:04.000 --> 00:06.000
+Se cargan desde res/raw
+
+00:06.000 --> 00:08.000
+Fin del vídeo de prueba
