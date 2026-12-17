@@ -36,7 +36,8 @@ Carpeta: `P2_Reproductor`
 - Tres pistas con Anterior / Siguiente
 - Pista rota saltada y disco que gira
 
-![EJ2 reproductor](UD3_Trabajo/P2_Reproductor/captura_app.png)
+![EJ2 reproductor](./P2_Reproductor/cap1_P2.png)
+![EJ2 pista rota](./P2_Reproductor/cap2roto_P2.png)
 
 **Explicación**
 - La barra se actualiza cada segundo con la posición de la canción. Si la arrastro, salta a ese punto.
